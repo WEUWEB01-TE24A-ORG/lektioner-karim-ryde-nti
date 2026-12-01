@@ -26,6 +26,6 @@
     "workbench.editorAssociations": {
         "*.md": "vscode.markdown.preview.editor"
     },
-
+  "chat.disableAIFeatures": true,
   "workbench.experimental.modernUI": false
 }
